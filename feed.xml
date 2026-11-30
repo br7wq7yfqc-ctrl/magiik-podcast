@@ -25,7 +25,54 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 12:55:17 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:11:32 +0300</lastBuildDate>
+    <item>
+      <title>Девятьсот разговоров в часовне</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Девятьсот разговоров в часовне
+
+В 2024 году часовня Петерскапелле в Люцерне на два месяца поставила в исповедальню ИИ-аватар в образе Иисуса. Это был художественный эксперимент вместе с лабораторией Immersive Realities Высшей школы Люцерна (HSLU), к столетию Швейцарского общества св. Луки «Искусство и Церковь». За время работы прошло около 900 разговоров на десятке языков, анкеты заполнили 290 человек. Медоед и Эгида разбирают, о чём люди спрашивали машину, что поняли организаторы и почему облик, место и ритуал добавляют ответу авторитет, но не знание.
+
+Таймкоды (12:45):
+0:00 Вступление и метка
+0:25 История про часовню
+1:38 Что внутри
+2:31 Лицо, голос и инструкция
+2:59 Защита людьми
+3:49 Девятьсот разговоров
+4:45 О чём спрашивали
+6:45 Что сказали посетители
+7:33 Как отвечал аватар
+8:04 Возражения и ложная новость
+8:43 Что поняли организаторы
+10:01 Домашний чат-бот
+10:51 Совет
+12:16 Последний вопрос
+
+Источники:
+https://www.kathluzern.ch/assets/1_Kath_Kirche_Stadt_Luzern/Dokumente/Medienmitteilungen/Report_Experimental_Art_Installation_Deus_in_Machina_First_Results_en.pdf
+https://www.kathluzern.ch/assets/1_Kath_Kirche_Stadt_Luzern/Dokumente/Medienmitteilungen/MM_2024_11_25_Deus_in_machina_KI-Jesus_en.pdf
+https://www.kathluzern.ch/assets/1_Kath_Kirche_Stadt_Luzern/Dokumente/Medienmitteilungen/MM_2024_08_12_Deus_in_machina.pdf
+https://www.kathluzern.ch/mein-engagement/deus-in-machina
+https://sites.hslu.ch/immersive-realities/en/deus-in-machina-ai-jesus-english/
+https://hub.hslu.ch/informatik/kirche-kunst-und-ki-dialog-mit-einem-jesus-avatar/
+https://www.unilu.ch/news/deus-in-machina-erfahrungsergebnisse-mit-dem-ki-jesus-8985/
+https://www.pfarrblattbern.ch/artikel/ki-jesus-werde-ich-jemals-wahre-liebe-finden
+https://www.theguardian.com/technology/2024/nov/21/deus-in-machina-swiss-church-installs-ai-powered-jesus
+https://philipphaslbauer.com/works/deus-in-machina/
+https://dl.acm.org/doi/full/10.1145/3773699.3773922
+
+Слушать в Яндекс Музыке: https://music.yandex.ru/album/43738527</description>
+      <itunes:summary>Медоед и Эгида разбирают художественный эксперимент 2024 года: в исповедальню поставили ИИ-аватар в образе Иисуса, прошло около 900 разговоров. Облик, место и ритуал добавляют ответу авторитет, но не знание. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep29-devyatsot-razgovorov-v-chasovne.mp3" type="audio/mpeg" length="18487067"/>
+      <guid isPermaLink="false">magiik-ep29-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 12:11:32 +0300</pubDate>
+      <itunes:duration>0:12:45</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep29-cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Чаевые для нейросети и другие приметы</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
