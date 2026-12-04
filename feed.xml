@@ -25,7 +25,61 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 12:11:32 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:44:36 +0300</lastBuildDate>
+    <item>
+      <title>Робот принял обеты</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Робот принял обеты
+
+Эгида «ведёт отдел кадров» и разбирает четыре «резюме» на духовные вакансии. Резюме выдуманы, а истории за ними настоящие: робот Габи принял обеты в храме Чогеса в Сеуле, службу в Фюрте почти целиком создала нейросеть, андроид Миндар проповедует в киотском храме Кодайдзи, а робот Пеппер в рясе так и не провёл настоящих похорон. Обстановка делает голос торжественнее, но не вернее. Доверять стоит не облачению, а тому, кто отвечает за слова.
+
+Таймкоды (10:06):
+0:00 Вступление и метка
+0:16 Отдел кадров
+0:34 Габи в храме Чогеса
+2:51 Служба в Фюрте
+4:38 Миндар в Киото
+7:16 Пеппер на похоронах
+8:19 Что это значит
+9:04 Совет
+9:38 Итог
+
+Источники:
+https://en.yna.co.kr/view/AEN20260506006000315
+https://www.theguardian.com/world/2026/may/08/jogyesa-temple-south-korea-humanoid-ai-robot-gabi
+https://arstechnica.com/information-technology/2023/06/chatgpt-takes-the-pulpit-ai-leads-experimental-church-service-in-germany/
+https://apnews.com/article/germany-church-protestants-chatgpt-ai-sermon-651f21c24cfb47e3122e987a7263d348
+https://futurezone.at/digital-life/chatgpt-gottesdienst-fuerth-ki-religion-kirche-st-paul-jonas-simmerlein/402483368
+https://taz.de/Gottesdienst-durch-Kuenstliche-Intelligenz/!5939632/
+https://thediplomat.com/2019/03/an-ancient-japanese-shrine-debuts-a-buddhist-robot/
+https://www.kodaiji.com/mindar/
+https://www.apa.org/news/press/releases/2023/07/robot-preachers-less-respect
+https://pubmed.ncbi.nlm.nih.gov/37486371/
+https://spectrum.ieee.org/pepper-now-available-at-funerals-as-a-more-affordable-alternative-to-human-priests
+https://www.reuters.com/article/us-japan-robotpriest-idUSKCN1B3133/
+https://www.japantimes.co.jp/news/2017/08/16/business/pepper-the-robot-to-don-buddhist-robe-for-its-new-funeral-services-role/
+https://www.globalbuddhism.org/article/download/1285/1122
+https://www.icohtec.org/wp-content/uploads/2022/09/27-1-53.pdf
+
+Слушать в Яндекс Музыке: https://music.yandex.ru/album/43738527
+
+Музыка магИИк:
+https://music.yandex.ru/artist/26647467
+https://vk.ru/artist/magiik_mtc5mdc1nzq0na
+
+https://t.me/aimageek
+https://vk.com/aimageek</description>
+      <itunes:summary>Эгида «ведёт отдел кадров» и разбирает четыре выдуманных резюме на духовные вакансии; истории за ними настоящие: робот Габи, служба в Фюрте, андроид Миндар, Пеппер в рясе. Обстановка делает голос торжественнее, но не вернее. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep30-robot-prinyal-obety.mp3" type="audio/mpeg" length="14671403"/>
+      <guid isPermaLink="false">magiik-ep30-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 10:44:36 +0300</pubDate>
+      <itunes:duration>0:10:06</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep30-cover.jpg"/>
+      <link>https://t.me/aimageek/632</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Девятьсот разговоров в часовне</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
