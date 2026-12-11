@@ -25,7 +25,59 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 14:54:44 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:52:45 +0300</lastBuildDate>
+    <item>
+      <title>Василиск: мысль, которую запретили думать</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+В июле 2010 года пользователь Роко описал на форуме LessWrong мысленный эксперимент: будущая сверхсильная нейросеть будто бы накажет тех, кто о ней знал и не помогал её появлению. Основатель форума Элиезер Юдковский удалил пост и запретил обсуждение темы примерно на пять лет.
+
+Медоед и Эгида разбирают:
+— что было в идее и почему сам Роко, по разбору Роба Бенсингера 2015 года, предлагал её как довод против такой системы;
+— почему участники форума отвергли рассуждение, а Юдковский в 2014 году пожалел о своей реакции;
+— как запрет сработал как реклама: эффект Стрейзанд (термин Майка Масника, 2005) и статья Slate 17 июля 2014 года «самый страшный мысленный эксперимент всех времён»;
+— как идею превратили в шутку: персонаж Граймс «рококо-василиск» в 2015 году и твит Илона Маска в мае 2018 года.
+
+Главная мысль: идея страшна лишь настолько, насколько она защищена от проверки. Если тревожная мысль не отпускает, стоит обратиться к живому специалисту, а нейросеть его не заменяет.
+
+Таймкоды (7:49):
+0:00 Вступление и метка
+0:33 Июль 2010: пост Роко и запрет темы
+1:42 Что было в идее
+3:05 Почему идею отвергли
+4:16 Запрет как реклама: эффект Стрейзанд
+5:28 Граймс, Маск и шутка
+6:16 Когда мысль не отпускает
+6:55 Вывод: проверяемая и непроверяемая мысль
+
+Выпуск в Telegram: https://t.me/aimageek/685
+
+Источники:
+https://en.wikipedia.org/wiki/Roko%27s_basilisk
+https://www.greaterwrong.com/posts/WBJZoeJypcNRmsdHx/a-few-misconceptions-surrounding-roko-s-basilisk
+https://slate.com/technology/2014/07/rokos-basilisk-the-most-terrifying-thought-experiment-of-all-time.html
+https://www.vice.com/en/article/what-is-rokos-basilisk-elon-musk-grimes/
+https://wordhistories.net/2019/03/26/streisand-effect/
+
+Подкаст магИИк · Яндекс Музыка:
+https://music.yandex.ru/album/43738527
+
+Музыка магИИк:
+https://music.yandex.ru/artist/26647467
+https://vk.ru/artist/magiik_mtc5mdc1nzq0na
+
+https://t.me/aimageek
+https://vk.com/aimageek</description>
+      <itunes:summary>В июле 2010 года пользователь Роко описал на форуме LessWrong мысленный эксперимент о будущей сверхсильной нейросети, а основатель форума Элиезер Юдковский удалил пост и запретил тему примерно на пять лет. Выпуск разбирает, что было в этой идее, почему её отвергли сами участники форума и почему запрет сделал её громче. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep32-vasilisk.mp3" type="audio/mpeg" length="11399261"/>
+      <guid isPermaLink="false">magiik-ep32-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 17:52:45 +0300</pubDate>
+      <itunes:duration>0:07:50</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep32-cover.jpg"/>
+      <link>https://t.me/aimageek/685</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Калифорнийская идеология</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
