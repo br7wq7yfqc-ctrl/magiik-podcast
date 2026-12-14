@@ -25,7 +25,58 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 17:52:45 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:05:44 +0300</lastBuildDate>
+    <item>
+      <title>Две коробки и всезнающий предсказатель: парадокс Ньюкома</title>
+      <description><![CDATA[Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Перед игроком два ящика: в прозрачном лежит тысяча долларов, а в закрытом миллион или ничего, смотря что заранее предсказал предсказатель, который почти никогда не ошибается. Один расчёт советует взять только закрытый ящик, другой — взять оба, и оба расчёта выглядят безупречными.
+
+Медоед и Эгида разбирают два безупречных расчёта, которые дают разные ответы, и спрашивают: если кто-то заранее знает мой выбор, остаётся ли этот выбор моим?
+
+Таймкоды (8:50):
+0:05 Вступление и метка
+0:21 Можно ли обмануть того, кто тебя знает
+0:43 Условие: два ящика и предсказатель
+1:54 Два расчёта: ожидаемая выгода и доминирование
+3:08 Два взгляда у стола с ящиками
+4:04 Что стоит за спором: причина и свидетельство
+5:30 Выбор между способами рассуждать
+6:25 Нейросети, которые предсказывают нас сегодня
+7:25 Выводы о свободе воли
+8:13 Если выбор знают заранее, мой ли он
+
+Выпуск в Telegram: https://t.me/aimageek/708
+
+Учиться работать с ИИ: ученИИе https://aimageek.ru/learn
+
+Источники:
+https://en.wikipedia.org/wiki/Newcomb%27s_problem
+https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf
+https://www.scientificamerican.com/article/mathematical-games-1974-03/
+https://survey2020.philpeople.org/survey/results/all
+https://plato.stanford.edu/entries/decision-causal/
+https://arxiv.org/abs/1710.05060
+
+Подкаст магИИк · Яндекс Музыка:
+https://music.yandex.ru/album/43738527
+
+Музыка магИИк:
+https://music.yandex.ru/artist/26647467
+https://vk.ru/artist/magiik_mtc5mdc1nzq0na
+
+https://t.me/aimageek
+https://vk.com/aimageek]]></description>
+      <itunes:summary>Перед игроком два ящика: в прозрачном лежит тысяча долларов, а в закрытом миллион или ничего, смотря что заранее предсказал предсказатель, который почти никогда не ошибается. Медоед и Эгида разбирают два безупречных расчёта, которые дают разные ответы, и спрашивают: если кто-то заранее знает мой выбор, остаётся ли этот выбор моим? Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep33-newcomb.mp3" type="audio/mpeg" length="12807829"/>
+      <guid isPermaLink="false">magiik-ep33-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 17:05:44 +0300</pubDate>
+      <itunes:duration>0:08:50</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep33-cover.jpg"/>
+      <link>https://t.me/aimageek/708</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Василиск: мысль, которую запретили думать</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
