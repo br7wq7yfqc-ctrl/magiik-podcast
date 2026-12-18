@@ -25,7 +25,52 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 17:05:44 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:25:44 +0300</lastBuildDate>
+    <item>
+      <title>Навигатор сказал «направо»: как люди слушались алгоритмов</title>
+      <description><![CDATA[Навигатор сказал «направо»: как люди слушались алгоритмов. Выпуск 34 подкаста магИИк.
+
+Почему человек едет прямо в воду, если навигатор сказал «направо»? В этом выпуске Медоед и Эгида разбирают документированные казусы с навигаторами без пострадавших — залив Моретон в Австралии (2012), гавань Хонокохау на Гавайях (2023) и предупреждение Службы национальных парков США по Долине Смерти — и объясняют, как работают самоуспокоенность при автоматизации и смещение доверия (Парасураман и Мэнзи, 2010).
+
+А затем смотрят на обратную историю — матч Гарри Каспарова против Дип Блю в мае 1997 года: спустя 15 лет инженер Мюррей Кэмпбелл рассказал Нейту Сильверу о программном сбое на 44-м ходе первой партии, и по оценке Сильвера чемпион мира принял случайный ход за глубокий замысел. В обеих историях алгоритм ничего не навязывал: решение всё равно остаётся за тем, кто сидит за рулём.
+
+Таймкоды:
+00:00 — Вступление и вопрос выпуска
+00:35 — Залив Моретон (2012), гавань Хонокохау (2023) и Долина Смерти
+03:34 — Почему почти всегда правая подсказка отучает проверять (Парасураман и Мэнзи, 2010)
+06:25 — Обратная сторона: Каспаров, Дип Блю и сорок четвёртый ход (1997)
+08:10 — Что общего: цена проверки и ответственность человека
+
+Сценарий написан заранее, наш голос синтезирован.
+
+Учиться работать с ИИ: ученИИе https://aimageek.ru/learn
+
+Источники:
+https://www.smh.com.au/traveller/inspiration/taking-the-most-direct-route-to-straddie-20120315-1v85m.html
+https://www.kitv.com/news/local/how-tourists-drove-into-honokohau-harbor-twice/article_8301993a-0053-11ee-b7d5-3368aed104be.html
+https://www.nps.gov/deva/planyourvisit/directions.htm
+https://www.theverge.com/2012/9/29/3426484/computer-glitch-deep-blue-garry-kasparov
+https://www.wired.com/story/deep-blue-bug/
+https://pubmed.ncbi.nlm.nih.gov/21077562/
+
+Подкаст магИИк · Яндекс Музыка:
+https://music.yandex.ru/album/43738527
+
+Выпуск в Telegram: https://t.me/aimageek/737
+Telegram: https://t.me/aimageek
+VK: https://vk.com/aimageek
+Дзен: https://dzen.ru/aimageek
+YouTube: https://www.youtube.com/@aimageek]]></description>
+      <itunes:summary>Почему человек едет прямо в воду, если навигатор сказал «направо»? В этом выпуске Медоед и Эгида разбирают документированные казусы с навигаторами без пострадавших — залив Моретон в Австралии (2012), гавань Хонокохау на Гавайях (2023) и предупреждение Службы национальных парков США по Долине Смерти — и объясняют, как работают самоуспокоенность при автоматизации и смещение доверия (Парасураман и Мэнзи, 2010). А затем смотрят на обратную историю — матч Гарри Каспарова против Дип Блю в мае 1997 года: спустя 15 лет инженер Мюррей Кэмпбелл рассказал Нейту Сильверу о программном сбое на 44-м ходе первой партии, и по оценке Сильвера чемпион мира принял случайный ход за глубокий замысел. В обеих историях алгоритм ничего не навязывал: решение всё равно остаётся за тем, кто сидит за рулём. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep34-navigator.mp3" type="audio/mpeg" length="15101609"/>
+      <guid isPermaLink="false">magiik-ep34-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 12:25:44 +0300</pubDate>
+      <itunes:duration>0:10:15</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep34-cover.jpg"/>
+      <link>https://t.me/aimageek/737</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Две коробки и всезнающий предсказатель: парадокс Ньюкома</title>
       <description><![CDATA[Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
