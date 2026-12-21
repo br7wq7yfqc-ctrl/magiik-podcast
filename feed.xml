@@ -27,6 +27,42 @@
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Fri, 18 Dec 2026 12:25:44 +0300</lastBuildDate>
     <item>
+      <title>Голос директора, бумага юриста</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Голос директора, бумага юриста
+
+В ноябре 2026 года прокуратура Южного округа Нью-Йорка раскрыла обвинительное заключение по схеме (июль 2024 — февраль 2026), в которой без взлома ИТ-систем через ИИ-клонирование голосов руководителей и подмену личностей реальных юристов, по версии обвинения, похитили около $129 млн. В выпуске также разбирается февральский инцидент итальянского банка Fideuram (€95 млн, €53 млн возвращено) и два случая, когда атаку остановили: бэк-офис инвестбанка ($2,85 млн) и вопрос топ-менеджера Ferrari о книге из живой памяти.
+
+Таймкоды (10:07):
+0:00 Вступление и схема без взлома
+0:46 Двойная декорация: подпись, голос директора и «юрист»
+2:27 Цифры и правовая оговорка
+3:57 Итальянский банк Fideuram (€95 млн)
+6:43 Два способа, которые остановили атаку
+8:03 Четыре правила гигиены доверия и вопросы
+
+Источники:
+https://www.pbs.org/newshour/nation/3-charged-in-129-million-ai-scheme-targeting-thousands-of-companies
+https://abcnews.com/US/trio-ai-impersonate-corporate-execs-defrauding-companies-130/story?id=137894421
+https://www.biometricupdate.com/202611/deepfake-ceos-stolen-lawyer-identities-fuel-alleged-129m-fraud
+https://www.techspot.com/news/114016-private-italian-bank-loses-millions-elaborate-ai-voice.html
+https://www.bankingnewsai.com/ai-incidents/fideuram-2026-voice-clone-ceo-fraud
+https://www.biometricupdate.com/202612/voice-cloning-scams-in-europe
+https://fortune.com/2024/07/27/ferrari-deepfake-attempt-scammer-security-question-ceo-benedetto-vigna-cybersecurity-ai/
+
+Слушать в Яндекс Музыке: https://music.yandex.ru/album/43738527</description>
+      <itunes:summary>Медоед и Эгида разбирают схему ИИ-подмены голосов директоров и юристов ($129 млн по обвинению в США, €95 млн в банке Fideuram) и показывают, почему доверие держится на проверке вне канала связи. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep35-golos-direktora.mp3" type="audio/mpeg" length="14653463"/>
+      <guid isPermaLink="false">magiik-ep35-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0300</pubDate>
+      <itunes:duration>0:10:07</itunes:duration>
+      <itunes:episode>35</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep35-cover.jpg"/>
+      <link>https://t.me/aimageek/772</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Навигатор сказал «направо»: как люди слушались алгоритмов</title>
       <description><![CDATA[Навигатор сказал «направо»: как люди слушались алгоритмов. Выпуск 34 подкаста магИИк.
 
