@@ -25,7 +25,44 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 12:25:44 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:12:34 +0300</lastBuildDate>
+    <item>
+      <title>Фламинго без головы: как настоящую фотографию выгнали с конкурса ИИ</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Фламинго без головы: как настоящую фотографию выгнали с конкурса ИИ
+
+В июне 2024 года фотограф Майлз Эстрей отправил на премию 1839 Awards снимок живого фламинго, спрятавшего голову в перьях, в категорию изображений, созданных ИИ. Работа получила третье место и приз зрительских симпатий, а затем была дисквалифицирована за то, что снимок настоящий. В выпуске также разбираются отказ Бориса Эльдагсена от награды премии Sony в 2023 году и декабрьский скандал 2026 года на 60-м фотоконкурсе Canon в Японии, где семейную фотографию восемь дней обвиняли в генерации, пока проверка исходников не подтвердила её подлинность.
+
+Таймкоды (9:52):
+0:00 Вступление
+0:09 Фламинго, которого выгнали с конкурса ИИ
+1:38 Что было после шорт-листа
+3:15 Борис Эльдагсен и премия Sony
+4:26 Семейная фотография на конкурсе Canon в Японии
+6:39 Конкурс микровидео Nikon
+8:11 Почему глаз ошибается в обе стороны
+9:01 Свидетель для фотографии: исходник
+
+Источники:
+https://www.cnn.com/2024/06/14/style/flamingo-photograph-ai-1839-awards
+https://petapixel.com/2024/06/12/photographer-disqualified-from-ai-image-contest-after-winning-with-real-photo/
+https://www.bbc.co.uk/news/entertainment-arts-65296763
+https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/
+https://www.photoworkout.com/canon-contest-ai-accusations-cleared/
+https://www.bbc.co.uk/news/articles/cr86z33pdy9vo
+
+Слушать в Яндекс Музыке: https://music.yandex.ru/album/43738527</description>
+      <itunes:summary>Медоед и Эгида разбирают, как настоящую фотографию живого фламинго выгнали с конкурса ИИ, и показывают, почему подлинность держится на том, что можно сверить с исходником. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep36-flamingo-bez-golovy.mp3" type="audio/mpeg" length="14618171"/>
+      <guid isPermaLink="false">magiik-ep36-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 14:12:34 +0300</pubDate>
+      <itunes:duration>0:09:52</itunes:duration>
+      <itunes:episode>36</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep36-cover.jpg"/>
+      <link>https://t.me/aimageek/790</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Голос директора, бумага юриста</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
