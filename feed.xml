@@ -25,7 +25,32 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 14:12:34 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:30:45 +0300</lastBuildDate>
+    <item>
+      <title>Отчёт, который сам себя подтвердил: как нейросеть нашла ссылки под готовый вывод</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Отчёт, который сам себя подтвердил: как нейросеть нашла ссылки под готовый вывод
+
+В марте 2025 года коммуна Тромсё в Норвегии опубликовала отчёт на 120 страниц, на котором держалось предложение закрыть восемь школ. Из 18 источников найти удалось только 7. Переписка сотрудника с ChatGPT показала: он просил нейросеть найти подтверждение готовому тезису, и она уверенно выдала «норвежские примеры» со ссылками. Разбираем, почему так вышло, что нашла внешняя проверка PwC и какую привычку стоит взять в 2027 год.
+
+Источники:
+https://www.nrk.no/tromsogfinnmark/brukte-ki-for-a-lage-ny-skolestruktur-i-tromso_-flere-feil-oppdaget-1.17359090
+https://www.nrk.no/tromsogfinnmark/ki-konklusjon-klar_-tromso-kommune-var-ikke-moden-for-a-ta-i-bruk-ki-1.17477767
+https://www.nrk.no/tromsogfinnmark/ki-skandalen-i-tromso_-ansatt-ba-om-kilder-som-stotter-skolenedleggelser-1.17582590
+
+Слушать в Яндекс Музыке: https://music.yandex.ru/album/43738527</description>
+      <itunes:summary>Медоед и Эгида разбирают, как нейросеть нашла ссылки под готовый вывод в отчёте коммуны Тромсё, и показывают, почему ссылка в ответе нейросети ещё не доказательство, пока человек не открыл источник. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep37-otchet-kotoryy-sam-sebya-podtverdil.mp3" type="audio/mpeg" length="9586215"/>
+      <guid isPermaLink="false">magiik-ep37-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 17:30:45 +0300</pubDate>
+      <itunes:duration>0:06:25</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep37-cover.jpg"/>
+      <link>https://t.me/aimageek/820</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
     <item>
       <title>Фламинго без головы: как настоящую фотографию выгнали с конкурса ИИ</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
