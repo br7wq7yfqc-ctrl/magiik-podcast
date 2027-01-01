@@ -27,6 +27,32 @@
     <atom:link href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Mon, 28 Dec 2026 17:30:45 +0300</lastBuildDate>
     <item>
+      <title>Новогоднее желание для нейросети</title>
+      <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
+
+Новогоднее желание для нейросети
+
+Первый день года Медоед и Эгида проводят за разговором о том, как нейросеть пытается «улучшить» праздник: сервис печати дорисовал детскую открытку, союз исландских художников поздравил коллег картинкой от ИИ, а бабушка подарила внучке столик с ИИ-портретом. И загадывают желание на 2027 год: машине — спрашивать, прежде чем «улучшать», людям — дарить своё.
+
+Источники:
+https://www.cnn.com/2026/12/22/tech/holiday-cards-ai-canva-vistaprint-cec
+https://icelandinsider.is/news/culture/icelandic-visual-artists-association-apologises-for-ai-christmas-greeting/
+https://www.usatoday.com/story/life/culture/2026/12/30/ai-slop-christmas-gifts-viral-spark-conversation/93409422007/
+https://www.spb.kp.ru/online/news/7341786/
+
+Слушать в Яндекс Музыке: https://music.yandex.ru/album/43738527</description>
+      <itunes:summary>Медоед и Эгида разбирают, как нейросеть пытается «улучшить» праздник — от детской новогодней открытки до подарков с ИИ-портретом, — и загадывают желание на 2027 год: машине — спрашивать, прежде чем «улучшать», людям — дарить своё. Сценарий написан заранее, наш голос синтезирован.</itunes:summary>
+      <enclosure url="https://br7wq7yfqc-ctrl.github.io/magiik-podcast/audio/magiik-ep38-novogodnee-zhelanie-dlya-neyroseti.mp3" type="audio/mpeg" length="14110207"/>
+      <guid isPermaLink="false">magiik-ep38-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 19:24:19 +0300</pubDate>
+      <itunes:duration>0:09:22</itunes:duration>
+      <itunes:episode>38</itunes:episode>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/br7wq7yfqc-ctrl/magiik-podcast@main/img/ep38-cover.jpg"/>
+      <link>https://t.me/aimageek/833</link>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
       <title>Отчёт, который сам себя подтвердил: как нейросеть нашла ссылки под готовый вывод</title>
       <description>Сценарий написан заранее, наш голос синтезирован. Медоед и Эгида.
 
